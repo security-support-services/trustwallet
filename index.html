@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrustWallet Security Support | Protect Your Crypto Assets</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔒</text></svg>">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3375BB',
+                        secondary: '#1A202C',
+                        accent: '#4FD1C5',
+                        dark: '#0F172A',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(to bottom right, #0F172A, #1E293B);
+            color: #E2E8F0;
+            min-height: 100vh;
+        }
+        
+        .hero-gradient {
+            background: radial-gradient(ellipse at top, rgba(51, 117, 187, 0.2), transparent 70%);
+        }
+        
+        .card-gradient {
+            background: linear-gradient(145deg, rgba(30, 41, 59, 0.8), rgba(15, 23, 42, 0.8));
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(74, 85, 104, 0.3);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+        }
+        
+        .security-level {
+            background: linear-gradient(90deg, #4FD1C5, #338CF5);
+        }
+        
+        .faq-item {
+            transition: all 0.3s ease;
+        }
+        
+        .faq-item.active {
+            background: rgba(51, 117, 187, 0.1);
+            border-color: #3375BB;
+        }
+        
+        .contact-form input, .contact-form textarea {
+            background: rgba(30, 41, 59, 0.5);
+            border: 1px solid rgba(74, 85, 104, 0.3);
+        }
+        
+        .glow {
+            box-shadow: 0 0 15px rgba(79, 209, 197, 0.5);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Header -->
+    <header class="fixed w-full z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center mr-3">
+                    <i class="fas fa-shield-alt text-white text-xl"></i>
+                </div>
+                <span class="text-white text-xl font-bold">Trust<span class="text-accent">Security</span></span>
+            </div>
+            <div class="hidden md:flex space-x-10">
+                <a href="#" class="text-gray-300 hover:text-white font-medium">Home</a>
+                <a href="#features" class="text-gray-300 hover:text-white font-medium">Features</a>
+                <a href="#protection" class="text-gray-300 hover:text-white font-medium">Protection</a>
+                <a href="#faq" class="text-gray-300 hover:text-white font-medium">FAQ</a>
+                <a href="#contact" class="text-gray-300 hover:text-white font-medium">Support</a>
+            </div>
+            <div class="flex items-center">
+                <button class="bg-primary hover:bg-blue-600 text-white px-5 py-2 rounded-lg font-medium transition duration-300">
+                    <i class="fas fa-lock mr-2"></i>Secure My Wallet
+                </button>
+                <button class="md:hidden ml-4 text-gray-300">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 hero-gradient">
+        <div class="container mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-12 md:mb-0">
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+                    Advanced Security for Your <span class="text-accent">TrustWallet</span>
+                </h1>
+                <p class="text-xl text-gray-300 mb-8 max-w-lg">
+                    Protect your crypto assets with enterprise-grade security features, real-time monitoring, and 24/7 expert support.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <button class="bg-accent hover:bg-teal-500 text-dark font-bold px-8 py-4 rounded-lg transition duration-300 flex items-center justify-center">
+                        <i class="fas fa-shield-alt mr-3"></i> Enable Protection Now
+                    </button>
+                    <button class="bg-secondary hover:bg-gray-800 text-white font-bold px-8 py-4 rounded-lg transition duration-300 flex items-center justify-center">
+                        <i class="fas fa-play-circle mr-3"></i> Watch Demo
+                    </button>
+                </div>
+                <div class="mt-10 flex items-center">
+                    <div class="flex -space-x-2">
+                        <div class="w-10 h-10 rounded-full bg-gray-700 border-2 border-dark"></div>
+                        <div class="w-10 h-10 rounded-full bg-gray-600 border-2 border-dark"></div>
+                        <div class="w-10 h-10 rounded-full bg-gray-500 border-2 border-dark"></div>
+                    </div>
+                    <p class="ml-4 text-gray-400">
+                        <span class="font-bold text-white">50,000+</span> users secured
+                    </p>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="card-gradient rounded-2xl p-8 max-w-md w-full transform rotate-3 glow">
+                    <div class="flex justify-between items-center mb-6">
+                        <div class="text-white font-bold">TrustWallet Security</div>
+                        <div class="text-accent">
+                            <i class="fas fa-shield-alt"></i> Active
+                        </div>
+                    </div>
+                    <div class="text-center mb-8">
+                        <div class="text-3xl font-bold text-white mb-2">Security Level</div>
+                        <div class="security-level h-3 rounded-full mb-2"></div>
+                        <div class="text-accent font-bold">Maximum Protection</div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-gray-800 rounded-lg p-4">
+                            <div class="text-gray-400 text-sm mb-1">Threats Blocked</div>
+                            <div class="text-white font-bold">1,248</div>
+                        </div>
+                        <div class="bg-gray-800 rounded-lg p-4">
+                            <div class="text-gray-400 text-sm mb-1">Secure Transactions</div>
+                            <div class="text-white font-bold">24,892</div>
+                        </div>
+                        <div class="bg-gray-800 rounded-lg p-4">
+                            <div class="text-gray-400 text-sm mb-1">Recovery Codes</div>
+                            <div class="text-white font-bold">3</div>
+                        </div>
+                        <div class="bg-gray-800 rounded-lg p-4">
+                            <div class="text-gray-400 text-sm mb-1">Last Scan</div>
+                            <div class="text-white font-bold">Today</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 px-6">
+        <div class="container mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Advanced Security <span class="text-accent">Features</span></h2>
+                <p class="text-gray-400">Our comprehensive security suite protects every aspect of your TrustWallet experience</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="card-gradient rounded-2xl p-8 feature-card transition duration-300">
+                    <div class="w-16 h-16 rounded-full bg-primary flex items-center justify-center mb-6">
+                        <i class="fas fa-fingerprint text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Biometric Authentication</h3>
+                    <p class="text-gray-400 mb-4">Secure access with fingerprint or face recognition for all transactions and sensitive operations.</p>
+                    <div class="flex">
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm mr-2">Mobile</span>
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm">Desktop</span>
+                    </div>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="card-gradient rounded-2xl p-8 feature-card transition duration-300">
+                    <div class="w-16 h-16 rounded-full bg-accent flex items-center justify-center mb-6">
+                        <i class="fas fa-bell text-dark text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Real-time Alerts</h3>
+                    <p class="text-gray-400 mb-4">Instant notifications for suspicious activities, large transactions, and security events.</p>
+                    <div class="flex">
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm mr-2">Push</span>
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm">Email</span>
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm">SMS</span>
+                    </div>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="card-gradient rounded-2xl p-8 feature-card transition duration-300">
+                    <div class="w-16 h-16 rounded-full bg-primary flex items-center justify-center mb-6">
+                        <i class="fas fa-lock text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Multi-Signature Wallets</h3>
+                    <p class="text-gray-400 mb-4">Require multiple approvals for transactions, adding an extra layer of security for your assets.</p>
+                    <div class="flex">
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm">Enterprise</span>
+                    </div>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="card-gradient rounded-2xl p-8 feature-card transition duration-300">
+                    <div class="w-16 h-16 rounded-full bg-accent flex items-center justify-center mb-6">
+                        <i class="fas fa-sync-alt text-dark text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Auto Address Whitelisting</h3>
+                    <p class="text-gray-400 mb-4">Automatically recognize and flag transactions to new addresses for verification.</p>
+                    <div class="flex">
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm">Smart</span>
+                    </div>
+                </div>
+                
+                <!-- Feature 5 -->
+                <div class="card-gradient rounded-2xl p-8 feature-card transition duration-300">
+                    <div class="w-16 h-16 rounded-full bg-primary flex items-center justify-center mb-6">
+                        <i class="fas fa-shield-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Phishing Protection</h3>
+                    <p class="text-gray-400 mb-4">Block malicious websites and scam attempts targeting your wallet credentials.</p>
+                    <div class="flex">
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm">Browser</span>
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm">Mobile</span>
+                    </div>
+                </div>
+                
+                <!-- Feature 6 -->
+                <div class="card-gradient rounded-2xl p-8 feature-card transition duration-300">
+                    <div class="w-16 h-16 rounded-full bg-accent flex items-center justify-center mb-6">
+                        <i class="fas fa-cloud-download-alt text-dark text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Encrypted Backups</h3>
+                    <p class="text-gray-400 mb-4">Automatically backup your wallet with military-grade encryption to secure cloud storage.</p>
+                    <div class="flex">
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm">Cloud</span>
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm">Local</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Protection Section -->
+    <section id="protection" class="py-20 px-6 bg-dark">
+        <div class="container mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Your <span class="text-accent">Protection</span> Journey</h2>
+                <p class="text-gray-400">Follow these steps to ensure maximum security for your TrustWallet</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <div class="relative">
+                        <!-- Step 1 -->
+                        <div class="flex items-start mb-12">
+                            <div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center flex-shrink-0 mr-6">
+                                <span class="text-white font-bold">1</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Enable Biometric Locks</h3>
+                                <p class="text-gray-400">Activate fingerprint or face recognition for all wallet access and transaction confirmations.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 2 -->
+                        <div class="flex items-start mb-12 ml-8">
+                            <div class="w-12 h-12 rounded-full bg-accent flex items-center justify-center flex-shrink-0 mr-6">
+                                <span class="text-dark font-bold">2</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Setup Transaction Alerts</h3>
+                                <p class="text-gray-400">Configure notifications for all transactions above your specified threshold amount.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 3 -->
+                        <div class="flex items-start mb-12">
+                            <div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center flex-shrink-0 mr-6">
+                                <span class="text-white font-bold">3</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Verify Recovery Phrase</h3>
+                                <p class="text-gray-400">Safely store your 12-word recovery phrase offline and verify its accuracy.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 4 -->
+                        <div class="flex items-start ml-8">
+                            <div class="w-12 h-12 rounded-full bg-accent flex items-center justify-center flex-shrink-0 mr-6">
+                                <span class="text-dark font-bold">4</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Activate Anti-Phishing</h3>
+                                <p class="text-gray-400">Enable website verification to protect against malicious sites and scams.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Connecting line -->
+                        <div class="absolute top-0 bottom-0 left-6 w-1 bg-gray-700 ml-5"></div>
+                    </div>
+                </div>
+                
+                <div class="md:w-2/5">
+                    <div class="card-gradient rounded-2xl p-8">
+                        <h3 class="text-xl font-bold mb-6">Security Checklist</h3>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <div class="w-8 h-8 rounded-full bg-green-500 flex items-center justify-center mr-4">
+                                    <i class="fas fa-check text-white text-sm"></i>
+                                </div>
+                                <span>Biometric Authentication</span>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-8 h-8 rounded-full bg-green-500 flex items-center justify-center mr-4">
+                                    <i class="fas fa-check text-white text-sm"></i>
+                                </div>
+                                <span>Recovery Phrase Verified</span>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-8 h-8 rounded-full bg-gray-700 flex items-center justify-center mr-4">
+                                    <i class="fas fa-times text-gray-400 text-sm"></i>
+                                </div>
+                                <span class="text-gray-400">Transaction Alerts</span>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-8 h-8 rounded-full bg-gray-700 flex items-center justify-center mr-4">
+                                    <i class="fas fa-times text-gray-400 text-sm"></i>
+                                </div>
+                                <span class="text-gray-400">Address Whitelisting</span>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-8 h-8 rounded-full bg-gray-700 flex items-center justify-center mr-4">
+                                    <i class="fas fa-times text-gray-400 text-sm"></i>
+                                </div>
+                                <span class="text-gray-400">Anti-Phishing Enabled</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 pt-6 border-t border-gray-700">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-400">Security Score</span>
+                                <span class="font-bold">40%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-accent h-2.5 rounded-full" style="width: 40%"></div>
+                            </div>
+                            <button class="w-full mt-6 bg-primary hover:bg-blue-600 text-white py-3 rounded-lg font-medium">
+                                Complete Security Setup
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 px-6">
+        <div class="container mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Security <span class="text-accent">FAQs</span></h2>
+                <p class="text-gray-400">Find answers to common security questions about TrustWallet</p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto">
+                <!-- FAQ 1 -->
+                <div class="card-gradient rounded-xl p-6 mb-4 faq-item">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-lg font-bold">How do I secure my recovery phrase?</h3>
+                        <i class="fas fa-chevron-down text-gray-400"></i>
+                    </div>
+                    <div class="mt-4 text-gray-400 hidden">
+                        <p>Your recovery phrase is the most critical security element. Follow these steps:</p>
+                        <ul class="list-disc pl-5 mt-2 space-y-2">
+                            <li>Write it down on paper (never digitally)</li>
+                            <li>Store in multiple secure physical locations</li>
+                            <li>Never share with anyone under any circumstances</li>
+                            <li>Consider using a fireproof/waterproof safe</li>
+                            <li>Verify you've recorded it correctly</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="card-gradient rounded-xl p-6 mb-4 faq-item">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-lg font-bold">What should I do if my device is lost or stolen?</h3>
+                        <i class="fas fa-chevron-down text-gray-400"></i>
+                    </div>
+                    <div class="mt-4 text-gray-400 hidden">
+                        <p>If your device is lost or stolen, take immediate action:</p>
+                        <ol class="list-decimal pl-5 mt-2 space-y-2">
+                            <li>Use another device to access your wallet using your recovery phrase</li>
+                            <li>Transfer funds to a new wallet if possible</li>
+                            <li>Enable remote wipe if available on your device</li>
+                            <li>Contact our support team for assistance</li>
+                            <li>Change all related passwords immediately</li>
+                        </ol>
+                    </div>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="card-gradient rounded-xl p-6 mb-4 faq-item">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-lg font-bold">How can I detect phishing attempts?</h3>
+                        <i class="fas fa-chevron-down text-gray-400"></i>
+                    </div>
+                    <div class="mt-4 text-gray-400 hidden">
+                        <p>Phishing attempts are common in crypto. Watch for these signs:</p>
+                        <ul class="list-disc pl-5 mt-2 space-y-2">
+                            <li>Unsolicited requests for your recovery phrase or private keys</li>
+                            <li>Websites with URLs similar to TrustWallet but with typos</li>
+                            <li>Emails with urgent security alerts requiring immediate action</li>
+                            <li>Social media accounts pretending to be official support</li>
+                            <li>Too-good-to-be-true offers or airdrops</li>
+                        </ul>
+                        <p class="mt-3">Always verify through official channels before taking any security actions.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 4 -->
+                <div class="card-gradient rounded-xl p-6 mb-4 faq-item">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-lg font-bold">Is TrustWallet safer than exchanges?</h3>
+                        <i class="fas fa-chevron-down text-gray-400"></i>
+                    </div>
+                    <div class="mt-4 text-gray-400 hidden">
+                        <p>TrustWallet and exchanges offer different security models:</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                            <div class="bg-gray-800 p-4 rounded-lg">
+                                <h4 class="font-bold text-accent mb-2">TrustWallet</h4>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start">
+                                        <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                        <span>You control your private keys</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                        <span>No third-party custody risk</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                        <span>Direct blockchain interactions</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="bg-gray-800 p-4 rounded-lg">
+                                <h4 class="font-bold text-accent mb-2">Exchanges</h4>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start">
+                                        <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                        <span>Easier recovery options</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-times-circle text-red-500 mt-1 mr-2"></i>
+                                        <span>Vulnerable to exchange hacks</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-times-circle text-red-500 mt-1 mr-2"></i>
+                                        <span>You don't control your assets</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <p class="mt-4">For maximum security, we recommend using TrustWallet for storage and exchanges only for trading.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 5 -->
+                <div class="card-gradient rounded-xl p-6 mb-4 faq-item">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-lg font-bold">How often should I update my TrustWallet app?</h3>
+                        <i class="fas fa-chevron-down text-gray-400"></i>
+                    </div>
+                    <div class="mt-4 text-gray-400 hidden">
+                        <p>Regular updates are crucial for security:</p>
+                        <ul class="list-disc pl-5 mt-2 space-y-2">
+                            <li>Enable automatic updates in your app store settings</li>
+                            <li>Check for updates at least once a month</li>
+                            <li>Always update immediately when security patches are released</li>
+                            <li>Verify the update comes from official app stores</li>
+                            <li>Read update notes to understand security improvements</li>
+                        </ul>
+                        <p class="mt-3">The latest version always contains important security enhancements and vulnerability fixes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-dark">
+        <div class="container mx-auto">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Security <span class="text-accent">Support</span></h2>
+                    <p class="text-gray-400">Our security experts are available 24/7 to assist with any issues or concerns</p>
+                </div>
+                
+                <div class="card-gradient rounded-2xl overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-2/5 bg-primary p-10">
+                            <h3 class="text-xl font-bold mb-6">Direct Support Channels</h3>
+                            
+                            <div class="space-y-6">
+                                <div class="flex items-start">
+                                    <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center flex-shrink-0 mr-4">
+                                        <i class="fas fa-envelope text-primary text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold mb-1">Email Support</h4>
+                                        <p class="text-blue-100">security@trustwalletsupport.com</p>
+                                        <p class="text-sm text-blue-200 mt-2">Response within 1 hour</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center flex-shrink-0 mr-4">
+                                        <i class="fas fa-comments text-primary text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold mb-1">Live Chat</h4>
+                                        <p class="text-blue-100">Available 24/7</p>
+                                        <p class="text-sm text-blue-200 mt-2">Instant connection to security experts</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center flex-shrink-0 mr-4">
+                                        <i class="fas fa-phone-alt text-primary text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold mb-1">Emergency Hotline</h4>
+                                        <p class="text-blue-100">+1 (888) 555-1234</p>
+                                        <p class="text-sm text-blue-200 mt-2">For immediate assistance with compromised wallets</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-10 pt-6 border-t border-blue-400">
+                                <h4 class="font-bold mb-3">Security Tips</h4>
+                                <ul class="text-blue-100 text-sm space-y-2">
+                                    <li class="flex items-start">
+                                        <i class="fas fa-check-circle mt-1 mr-2"></i>
+                                        <span>Never share your recovery phrase with anyone</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-check-circle mt-1 mr-2"></i>
+                                        <span>Always verify website URLs before entering credentials</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-check-circle mt-1 mr-2"></i>
+                                        <span>Enable all available security features in TrustWallet</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="md:w-3/5 p-10">
+                            <h3 class="text-xl font-bold mb-6">Contact Security Support</h3>
+                            
+                            <form class="contact-form">
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                                    <div>
+                                        <label class="block text-gray-300 mb-2">Your Name</label>
+                                        <input type="text" class="w-full px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent">
+                                    </div>
+                                    <div>
+                                        <label class="block text-gray-300 mb-2">Email Address</label>
+                                        <input type="email" class="w-full px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent">
+                                    </div>
+                                </div>
+                                
+                                <div class="mb-6">
+                                    <label class="block text-gray-300 mb-2">Issue Type</label>
+                                    <select class="w-full px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent bg-gray-800">
+                                        <option>Security Concern</option>
+                                        <option>Suspicious Activity</option>
+                                        <option>Lost Access</option>
+                                        <option>Phishing Attempt</option>
+                                        <option>Feature Request</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="mb-6">
+                                    <label class="block text-gray-300 mb-2">Wallet Address (if applicable)</label>
+                                    <input type="text" class="w-full px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent" placeholder="0x...">
+                                </div>
+                                
+                                <div class="mb-6">
+                                    <label class="block text-gray-300 mb-2">Message</label>
+                                    <textarea rows="4" class="w-full px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent"></textarea>
+                                </div>
+                                
+                                <div class="flex items-center mb-6">
+                                    <input type="checkbox" id="urgent" class="w-4 h-4 mr-3">
+                                    <label for="urgent" class="text-gray-300">This is an urgent security issue</label>
+                                </div>
+                                
+                                <button type="submit" class="w-full bg-accent hover:bg-teal-500 text-dark font-bold py-3 rounded-lg transition duration-300">
+                                    Send Security Request
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-gray-800">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center mr-3">
+                            <i class="fas fa-shield-alt text-white text-xl"></i>
+                        </div>
+                        <span class="text-white text-xl font-bold">Trust<span class="text-accent">Security</span></span>
+                    </div>
+                    <p class="text-gray-400 mb-6">Enterprise-grade security solutions for TrustWallet users. Protecting your crypto assets 24/7.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-discord"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold mb-6">Security Resources</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Security Guides</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Blog & Updates</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Phishing Database</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Smart Contract Audits</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Security Whitepaper</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="#features" class="text-gray-400 hover:text-white">Features</a></li>
+                        <li><a href="#protection" class="text-gray-400 hover:text-white">Protection</a></li>
+                        <li><a href="#faq" class="text-gray-400 hover:text-white">FAQ</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white">Support</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold mb-6">Stay Protected</h4>
+                    <p class="text-gray-400 mb-6">Subscribe to our security alerts newsletter</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email" class="px-4 py-3 bg-gray-800 rounded-l-lg w-full focus:outline-none">
+                        <button class="bg-accent hover:bg-teal-500 text-dark px-4 rounded-r-lg">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-500">© 2023 TrustWallet Security Support. All rights reserved. This is an independent security service for TrustWallet users.</p>
+                <p class="text-gray-600 mt-2 text-sm">TrustWallet is a trademark of Trust Wallet. This site is not officially affiliated with Trust Wallet.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ toggle functionality
+        document.querySelectorAll('.faq-item').forEach(item => {
+            const header = item.querySelector('div:first-child');
+            const content = item.querySelector('div:last-child');
+            
+            header.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                
+                // Close all FAQ items
+                document.querySelectorAll('.faq-item').forEach(faq => {
+                    faq.classList.remove('active');
+                    faq.querySelector('div:last-child').classList.add('hidden');
+                    faq.querySelector('.fa-chevron-down').classList.remove('fa-chevron-up');
+                });
+                
+                // Open current if not active
+                if (!isActive) {
+                    item.classList.add('active');
+                    content.classList.remove('hidden');
+                    header.querySelector('.fa-chevron-down').classList.add('fa-chevron-up');
+                }
+            });
+        });
+        
+        // Form submission
+        const contactForm = document.querySelector('.contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                
+                // Show success message
+                alert('Your security request has been submitted! Our team will contact you shortly.');
+                
+                // Reset form
+                contactForm.reset();
+            });
+        }
+        
+        // Security level animation
+        const securityLevel = document.querySelector('.security-level');
+        if (securityLevel) {
+            setTimeout(() => {
+                securityLevel.style.width = '100%';
+            }, 500);
+        }
+    </script>
+</body>
+</html>
